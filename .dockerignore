@@ -1,0 +1,11 @@
+.env
+.git
+.venv
+__pycache__
+*.pyc
+data
+artifacts
+notebooks
+tests
+training
+*.zip

@@ -1,0 +1,3 @@
+# Only needed for training in Colab (TensorFlow, pandas, scikit-learn, matplotlib are preinstalled there)
+sentence-transformers
+python-dotenv

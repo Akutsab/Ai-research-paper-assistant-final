@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+data/*
+!data/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+*.zip
+
+.env
+.venv/
+artifacts/*
+data/
+paper_assistant_ui/build/

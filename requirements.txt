@@ -1,0 +1,22 @@
+# Runtime dependencies (used by Docker and for local runs). CPU only: no GPU needed for inference.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+tensorflow-cpu>=2.16
+numpy
+pandas
+scikit-learn
+sentence-transformers
+langchain>=0.3
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+langchain-google-genai
+chromadb
+pymupdf
+rank-bm25
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic>=2
+python-dotenv

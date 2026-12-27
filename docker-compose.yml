@@ -1,0 +1,12 @@
+services:
+  paper-assistant:
+    build: .
+    image: ai-research-paper-assistant:latest
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./artifacts:/app/artifacts:ro   # trained model files from Colab
+      - ./data:/app/data                # uploaded PDFs + Chroma index (persist between restarts)
+    restart: unless-stopped
