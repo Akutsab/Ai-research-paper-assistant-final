@@ -1,5 +1,8 @@
 # AI Research Paper Assistant
 
+Demo(walkthrough)-https://drive.google.com/file/d/1QCf8_pNpV6LDdVeTePGd6Q9Hk_f-ZGrR/view?usp=sharing
+
+
 Classify arXiv categories, recommend similar papers, and chat with uploaded papers, served as a **FastAPI** app in **Docker**.
 
 | Feature | Tech |
